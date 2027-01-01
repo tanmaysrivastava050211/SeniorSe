@@ -1,0 +1,44 @@
+[
+  {
+    "model": "colleges.college",
+    "pk": 1,
+    "fields": {
+      "name": "IMS Engineering College",
+      "slug": "imsec-ghaziabad",
+      "email_domain": "imsec.ac.in",
+      "city": "Ghaziabad",
+      "state": "Uttar Pradesh",
+      "is_active": true,
+      "created_at": "2026-01-01T00:00:00Z",
+      "updated_at": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "colleges.college",
+    "pk": 2,
+    "fields": {
+      "name": "Indian Institute of Technology Bombay",
+      "slug": "iit-bombay",
+      "email_domain": "iitb.ac.in",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "is_active": true,
+      "created_at": "2026-01-01T00:00:00Z",
+      "updated_at": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "colleges.college",
+    "pk": 3,
+    "fields": {
+      "name": "COEP Technological University",
+      "slug": "coep-pune",
+      "email_domain": "coep.ac.in",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "is_active": true,
+      "created_at": "2026-01-01T00:00:00Z",
+      "updated_at": "2026-01-01T00:00:00Z"
+    }
+  }
+]

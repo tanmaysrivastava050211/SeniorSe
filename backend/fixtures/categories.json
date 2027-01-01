@@ -1,0 +1,80 @@
+[
+  {
+    "model": "listings.category",
+    "pk": 1,
+    "fields": {
+      "name": "Cooling & Appliances",
+      "slug": "cooling-appliances",
+      "icon": "fan",
+      "parent": null,
+      "depreciation_rate": "0.25",
+      "created_at": "2026-01-01T00:00:00Z",
+      "updated_at": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "listings.category",
+    "pk": 2,
+    "fields": {
+      "name": "Laptops & Electronics",
+      "slug": "laptops-electronics",
+      "icon": "laptop",
+      "parent": null,
+      "depreciation_rate": "0.30",
+      "created_at": "2026-01-01T00:00:00Z",
+      "updated_at": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "listings.category",
+    "pk": 3,
+    "fields": {
+      "name": "Furniture & Bedding",
+      "slug": "furniture-bedding",
+      "icon": "bed-double",
+      "parent": null,
+      "depreciation_rate": "0.20",
+      "created_at": "2026-01-01T00:00:00Z",
+      "updated_at": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "listings.category",
+    "pk": 4,
+    "fields": {
+      "name": "Books & Notes",
+      "slug": "books-notes",
+      "icon": "book-open",
+      "parent": null,
+      "depreciation_rate": "0.35",
+      "created_at": "2026-01-01T00:00:00Z",
+      "updated_at": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "listings.category",
+    "pk": 5,
+    "fields": {
+      "name": "Cycles & Transport",
+      "slug": "cycles-transport",
+      "icon": "bike",
+      "parent": null,
+      "depreciation_rate": "0.22",
+      "created_at": "2026-01-01T00:00:00Z",
+      "updated_at": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "listings.category",
+    "pk": 6,
+    "fields": {
+      "name": "Other",
+      "slug": "other",
+      "icon": "package",
+      "parent": null,
+      "depreciation_rate": "0.25",
+      "created_at": "2026-01-01T00:00:00Z",
+      "updated_at": "2026-01-01T00:00:00Z"
+    }
+  }
+]
